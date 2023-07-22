@@ -69,7 +69,7 @@ Setelah folder terbuka, anda dapat masuk ke menu `Source Control` pada sidebar u
 
 ## Memasukkan Data Anggota
 
-Pada menu `Explorer`, mulailah dengan membuat sebuah folder sebuah dengan penamanaan sesuai NIM masing-masing anggota dan masukkan gambar dengan format `{nim}_foto.png`. Kemudian buatlah file untuk menulis biodata dengan format `README.md`, disini anda dapat menulis biodata dengan menggunakan sintaks Markdown. **Markdown** adalah bahasa markup yang digunakan untuk menulis teks dengan format yang lebih kompleks dengan menambahkan elemen seperti heading, list, link, dan lainnya. Untuk melihat dan mempelajari sintaks Markdown lebih lanjut dapat dilihat pada [markdownguide.org/cheat-sheet](https://markdownguide.org/cheat-sheet).
+Pada menu `Explorer`, mulailah dengan membuat sebuah folder sebuah dengan penamanaan sesuai NIM masing-masing anggota dan masukkan gambar dengan format `{nim}_foto.png`. Kemudian buatlah file untuk menulis biodata dengan format `README.md`, disini anda dapat menulis biodata dengan menggunakan sintaks Markdown. **Markdown** adalah bahasa markup yang digunakan untuk menulis teks dengan format yang lebih kompleks dengan menambahkan elemen seperti heading, list, link, dan lainnya. Untuk melihat dan mempelajari sintaks Markdown lebih lanjut dapat dilihat pada [markdownguide.org/cheat-sheet](https://markdownguide.org/cheat-sheet). Untuk mendapatkan gambar-gambar yang diperlukan anda dapat mendownloadnya melalui [Google Drive](https://drive.google.com/drive/folders/1wHvHhNya24xD3A_w0F-Y3mxPgPXeTNb7?usp=sharing).
 
 
 <img src="https://i.ibb.co/df7Jcxz/12-vscode-insert-data.png" alt="12-vscode-insert-data" width="540" />
