@@ -53,7 +53,7 @@ Lakukan instalasi Visual Studio Code yang telah didownload pada [code.visualstud
 
 Lakukan instalasi dan biarkan semua pengaturan pada kondisi default.
 
-<img src="https://i.ibb.co/pbw3m6M/09-vscode-installation.png" alt="09-vscode-installation" width="540" />
+<img src="https://i.ibb.co/0j7pnMX/09-vscode-installation.png" alt="09-vscode-installation" width="540" />
 
 # Membuat Buku Angkatan
 
@@ -71,9 +71,7 @@ Setelah folder terbuka, anda dapat masuk ke menu `Source Control` pada sidebar u
 
 Pada menu `Explorer`, mulailah dengan membuat sebuah folder sebuah dengan penamanaan sesuai NIM masing-masing anggota dan masukkan gambar dengan format `{nim}_foto.png`. Kemudian buatlah file untuk menulis biodata dengan format `README.md`, disini anda dapat menulis biodata dengan menggunakan sintaks Markdown. **Markdown** adalah bahasa markup yang digunakan untuk menulis teks dengan format yang lebih kompleks dengan menambahkan elemen seperti heading, list, link, dan lainnya. Untuk melihat dan mempelajari sintaks Markdown lebih lanjut dapat dilihat pada [markdownguide.org/cheat-sheet](https://markdownguide.org/cheat-sheet). Untuk mendapatkan gambar-gambar yang diperlukan anda dapat mendownloadnya melalui [Google Drive](https://drive.google.com/drive/folders/1wHvHhNya24xD3A_w0F-Y3mxPgPXeTNb7?usp=sharing).
 
-
 <img src="https://i.ibb.co/df7Jcxz/12-vscode-insert-data.png" alt="12-vscode-insert-data" width="540" />
-
 
 Setiap perubahan data anggota dapat direkam dengan melakukan perintah Commit pada Git. **Commit** adalah perintah untuk merekam perubahan ke dalam repository dan menyisipkan pesan untuk menjelaskan perubahan yang terjadi. Pada Visual Studio Code, Commit dapat dilakukan dengan masuk ke menu `Source Control`. Git akan melacak setiap perubahan pada file, kita dapat memilih file mana saja yang ingin direkam pada sebuah commit dan memberikan pesan yang menjelaskan perubahan yang terjadi pada kolom yang disediakan. Berikan pesan pada commit yang dibuat dengan format `Memasukkan data anggota {nim}`, kemudian tekan tombol `Commit`.
 
